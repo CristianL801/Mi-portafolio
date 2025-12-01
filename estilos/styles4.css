@@ -271,7 +271,97 @@ body {
 #pasatiempos p{
     text-align: center;
 }
+#proyectos{
+    width: 70%;
+    margin: 40px auto;
+    padding: 50px;
+    background-color: #2C3E50;
+    border-radius: 20px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
 
+#proyectos:hover{
+    background-color: #34495E;
+    transform: scale(1.03);
+}
+
+#proyectos h2{
+    text-align: center;
+    color: #A29BFE;
+}
+
+#proyectos ul{
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+#proyectos li{
+    background-color: #34495e;
+    border-radius: 20px;
+    padding: 20px;
+    margin-top: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+#proyectos li:hover{
+    background-color: #3b5166;
+    transform: scale(1.03);
+}
+
+#proyectos h3{
+    color: #ECF0F1;
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+#proyectos p{
+    color: #BDC3C7;
+    line-height: 1.5;
+    margin-bottom: 15px;
+}
+
+#proyectos .fotos {
+    width: 200px;        
+    height: 300px;       
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#proyectos .fotos img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;   
+    border-radius: 15px; 
+}
+
+.link-proyecto{
+    margin-top: 10px;
+}
+
+.link-btn{
+    display: inline-block;
+    padding: 10px 20px;
+    border-radius: 20px;
+    background-color: #A29BFE;
+    color: #1F2A36;
+    text-decoration: none;
+    font-weight: bold;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    transition: background-color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.link-btn:hover{
+    background-color: #dfe6ff;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.4);
+}
 
 
 
